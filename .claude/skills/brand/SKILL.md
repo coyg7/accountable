@@ -1,3 +1,7 @@
+---
+name: brand
+description: Acountable's fonts, colors and tone. Use for any UI work.
+---
 # Brand
 
 ## Fonts
